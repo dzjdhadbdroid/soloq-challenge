@@ -1,5 +1,5 @@
 {
- "updated": 1796823801,
+ "updated": 1796877586,
  "key_ok": true,
  "start": "2026-10-22",
  "end": "2026-11-22",
@@ -49,9 +49,9 @@
    "name": "Kuro",
    "riot": "NotKuroGiryy#LUI",
    "tier": "EMERALD",
-   "div": 4,
-   "lp": 72,
-   "w": 298,
+   "div": 3,
+   "lp": 16,
+   "w": 300,
    "l": 286,
    "champs": [
     "Gnar",
