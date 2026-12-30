@@ -1,5 +1,5 @@
 {
- "updated": 1798645005,
+ "updated": 1798660016,
  "key_ok": true,
  "start": "2026-10-22",
  "end": "2026-11-22",
@@ -9,11 +9,12 @@
    "name": "Purple",
    "riot": "PurpleBBear#EUW",
    "tier": "GOLD",
-   "div": 3,
-   "lp": 15,
+   "div": 4,
+   "lp": 95,
    "w": 58,
-   "l": 54,
+   "l": 55,
    "champs": [
+    "Vex",
     "Vex",
     "Vex",
     "Vex",
@@ -22,20 +23,19 @@
     "Tristana",
     "Vayne",
     "Tristana",
-    "Vex",
-    "Vayne"
+    "Vex"
    ],
-   "last10": "WWLWWLLLLL",
+   "last10": "LWWLWWLLLL",
    "unranked": false,
    "lplast": {
     "win": 20,
     "loss": -21
    },
    "lpd": [
+    null,
     20,
     19,
     -21,
-    null,
     null,
     null,
     null,
